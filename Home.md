@@ -10,4 +10,3 @@
 - Pyscript
 - Firebase
 - Bootstrap
-- 
